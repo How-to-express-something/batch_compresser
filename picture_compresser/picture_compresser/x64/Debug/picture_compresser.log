@@ -1,0 +1,6 @@
+﻿  main.cpp
+C:\OPENCV\opencv\build\include\opencv2\imgcodecs.hpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“main.cpp”)
+  
+C:\vsProject\picture_compresser\picture_compresser\main.cpp(109,17): warning C4244: “初始化”: 从“uintmax_t”转换到“int”，可能丢失数据
+  picture_compresser.vcxproj -> C:\vsProject\picture_compresser\x64\Debug\picture_compresser.exe
